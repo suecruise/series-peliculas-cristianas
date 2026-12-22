@@ -480,12 +480,6 @@
     "url": "https://worldasianseries.wixsite.com/grandeseriesbiblicas/post/el-cuarto-rey-mago"
   },
   {
-    "titulo": "El Arca (2007)",
-    "categoria": "peliculas_biblicas",
-    "sinopsis": "Película sobre Noé y su familia preservando la vida durante el diluvio.",
-    "url": "https://worldasianseries.wixsite.com/grandeseriesbiblicas/post/el-arca-2007"
-  },
-  {
     "titulo": "Tomás",
     "categoria": "peliculas_biblicas",
     "sinopsis": "La historia del apóstol Tomás tras la crucifixión y su encuentro con Jesús resucitado.",
@@ -718,6 +712,12 @@
     "categoria": "peliculas_cristianas",
     "sinopsis": "El anuncio del ángel Gabriel y el nacimiento de Jesús en Belén.",
     "url": "https://worldasianseries.wixsite.com/grandeseriesbiblicas/post/la-primera-navidad-nacimiento-de-jesús"
+  },
+  {
+    "titulo": "El Arca (2007)",
+    "categoria": "peliculas_cristianas",
+    "sinopsis": "Película sobre Noé y su familia preservando la vida durante el diluvio.",
+    "url": "https://worldasianseries.wixsite.com/grandeseriesbiblicas/post/el-arca-2007"
   },
   {
     "titulo": "El Perdón",
